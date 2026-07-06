@@ -65,9 +65,9 @@ def main():
     args = ler_argumentos()
 
     if (args.m <= 0) or (args.m % 2 == 0):
-        raise("O argumento 'm' precisa ser um inteiro positivo e ímpar.")
+        raise ValueError("O argumento 'm' precisa ser um inteiro positivo e ímpar.")
     elif (args.k < 0):
-        raise("O argumento 'k' precisa ser um número real maior ou igual a 0.")
+        raise ValueError("O argumento 'k' precisa ser um número real maior ou igual a 0.")
     else:
         imagem = ler_img(args.imagem)
         m = args.m
@@ -91,6 +91,3 @@ def main():
 if __name__ == "__main__":
     main()
 
-
-if __name__ == "__main__":
-    main()
